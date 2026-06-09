@@ -1,0 +1,6 @@
+{
+  "name": "StudyTime",
+  "description": "個人化的 AI 學習計時器與陪讀助理，提供自訂學習與休息時間、專注紀錄與圖表、Gemini 陪讀與個人化建議。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
